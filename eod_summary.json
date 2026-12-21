@@ -1,162 +1,162 @@
 {
-  "generated_at_ist": "2026-12-18T16:38:00.798799+05:30",
+  "generated_at_ist": "2026-12-21T16:46:46.193762+05:30",
   "data_as_of_dates": [
-    "18 Dec"
+    "21 Dec"
   ],
   "is_stale": true,
-  "stale_warning": "Alert: File me abhi tak '['18 Dec']' ka hi data hai ('None' missing hai).",
+  "stale_warning": "Alert: File me abhi tak '['21 Dec']' ka hi data hai ('None' missing hai).",
   "indices": {
     "NIFTY": {
       "symbol": "NIFTY",
-      "date": "18 Dec",
-      "close_price": 25728.55,
-      "change_pct": 0.27
+      "date": "21 Dec",
+      "close_price": 25562.55,
+      "change_pct": -0.65
     },
     "BANKNIFTY": {
       "symbol": "BANKNIFTY",
-      "date": "18 Dec",
-      "close_price": 63909.6,
-      "change_pct": 0.52
+      "date": "21 Dec",
+      "close_price": 62906.95,
+      "change_pct": -1.57
     }
   },
   "market_mood": {
     "total_stocks": 85,
     "daily_change_mood": {
-      "bull": 51,
-      "bear": 34,
+      "bull": 19,
+      "bear": 66,
       "flat": 0,
-      "bull_pct": 60,
-      "bear_pct": 40
+      "bull_pct": 22,
+      "bear_pct": 78
     },
     "technical_trend_mood": {
-      "bull": 32,
-      "bear": 53,
-      "bull_pct": 38,
-      "bear_pct": 62
+      "bull": 25,
+      "bear": 60,
+      "bull_pct": 29,
+      "bear_pct": 71
     }
   },
   "top_gainers": [
     {
-      "stock": "SUNPHARMA",
-      "sector": "Pharma",
-      "close_price": 2170.8,
-      "change_pct": 4.62
-    },
-    {
-      "stock": "CIPLA",
-      "sector": "Pharma",
-      "close_price": 1589.5,
-      "change_pct": 4.54
-    },
-    {
-      "stock": "BANKBARODA",
-      "sector": "Banking",
-      "close_price": 303.0,
-      "change_pct": 4.07
-    },
-    {
-      "stock": "UNIONBANK",
-      "sector": "Banking",
-      "close_price": 206.5,
-      "change_pct": 3.8
-    },
-    {
-      "stock": "PNB",
-      "sector": "Banking",
-      "close_price": 148.7,
-      "change_pct": 3.36
-    },
-    {
-      "stock": "CANBK",
-      "sector": "Banking",
-      "close_price": 129.55,
-      "change_pct": 3.31
-    },
-    {
-      "stock": "TECHM",
-      "sector": "IT",
-      "close_price": 960.8,
-      "change_pct": 3.15
-    },
-    {
-      "stock": "SBIN",
-      "sector": "Banking",
-      "close_price": 1112.0,
-      "change_pct": 2.7
-    },
-    {
       "stock": "HAL",
       "sector": "Capital Goods",
-      "close_price": 5561.5,
-      "change_pct": 2.5
+      "close_price": 5762.5,
+      "change_pct": 3.61
     },
     {
-      "stock": "RECLTD",
-      "sector": "Finance",
-      "close_price": 286.5,
-      "change_pct": 1.99
-    }
-  ],
-  "top_losers": [
-    {
-      "stock": "INDIGO",
-      "sector": "Services",
-      "close_price": 5582.0,
-      "change_pct": -2.24
+      "stock": "TITAN",
+      "sector": "Consumer",
+      "close_price": 4742.0,
+      "change_pct": 1.7
     },
     {
-      "stock": "BHARTIARTL",
-      "sector": "Telecom",
-      "close_price": 2002.4,
-      "change_pct": -1.75
-    },
-    {
-      "stock": "DLF",
-      "sector": "Infra",
-      "close_price": 793.0,
-      "change_pct": -1.74
-    },
-    {
-      "stock": "AXISBANK",
-      "sector": "Banking",
-      "close_price": 1405.4,
-      "change_pct": -1.7
-    },
-    {
-      "stock": "MOTHERSON",
-      "sector": "Auto",
-      "close_price": 166.17,
-      "change_pct": -1.67
-    },
-    {
-      "stock": "CGPOWER",
+      "stock": "BEL",
       "sector": "Capital Goods",
-      "close_price": 802.0,
-      "change_pct": -1.47
+      "close_price": 426.15,
+      "change_pct": 1.66
     },
     {
-      "stock": "ICICIBANK",
-      "sector": "Banking",
-      "close_price": 1636.3,
-      "change_pct": -1.4
+      "stock": "WIPRO",
+      "sector": "IT",
+      "close_price": 189.6,
+      "change_pct": 1.5
+    },
+    {
+      "stock": "INFY",
+      "sector": "IT",
+      "close_price": 1115.0,
+      "change_pct": 1.47
+    },
+    {
+      "stock": "TRENT",
+      "sector": "Consumer",
+      "close_price": 3235.0,
+      "change_pct": 1.22
     },
     {
       "stock": "SIEMENS",
       "sector": "Capital Goods",
-      "close_price": 3757.3,
-      "change_pct": -1.31
+      "close_price": 3799.6,
+      "change_pct": 1.13
     },
     {
-      "stock": "POLYCAB",
+      "stock": "BHARTIARTL",
+      "sector": "Telecom",
+      "close_price": 2016.9,
+      "change_pct": 0.72
+    },
+    {
+      "stock": "M&M",
+      "sector": "Auto",
+      "close_price": 3484.6,
+      "change_pct": 0.65
+    },
+    {
+      "stock": "ASIANPAINT",
+      "sector": "Consumer",
+      "close_price": 2550.0,
+      "change_pct": 0.52
+    }
+  ],
+  "top_losers": [
+    {
+      "stock": "UNIONBANK",
+      "sector": "Banking",
+      "close_price": 195.11,
+      "change_pct": -5.52
+    },
+    {
+      "stock": "PNB",
+      "sector": "Banking",
+      "close_price": 141.22,
+      "change_pct": -5.03
+    },
+    {
+      "stock": "ADANIENT",
+      "sector": "Metal",
+      "close_price": 2265.8,
+      "change_pct": -5.03
+    },
+    {
+      "stock": "AMBUJACEM",
+      "sector": "Infra",
+      "close_price": 324.25,
+      "change_pct": -4.91
+    },
+    {
+      "stock": "BANKBARODA",
+      "sector": "Banking",
+      "close_price": 288.95,
+      "change_pct": -4.64
+    },
+    {
+      "stock": "SUZLON",
       "sector": "Capital Goods",
-      "close_price": 7337.0,
-      "change_pct": -1.27
+      "close_price": 31.98,
+      "change_pct": -4.42
     },
     {
-      "stock": "TATAPOWER",
-      "sector": "Energy",
-      "close_price": 322.95,
-      "change_pct": -1.24
+      "stock": "DRREDDY",
+      "sector": "Pharma",
+      "close_price": 1327.0,
+      "change_pct": -4.24
+    },
+    {
+      "stock": "CANBK",
+      "sector": "Banking",
+      "close_price": 124.17,
+      "change_pct": -4.15
+    },
+    {
+      "stock": "SHREECEM",
+      "sector": "Infra",
+      "close_price": 22445.0,
+      "change_pct": -4.12
+    },
+    {
+      "stock": "CIPLA",
+      "sector": "Pharma",
+      "close_price": 1525.6,
+      "change_pct": -4.02
     }
   ]
 }
