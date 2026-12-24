@@ -1,162 +1,162 @@
 {
-  "generated_at_ist": "2026-12-23T16:41:56.242705+05:30",
+  "generated_at_ist": "2026-12-24T16:47:55.361990+05:30",
   "data_as_of_dates": [
-    "23 Dec"
+    "24 Dec"
   ],
   "is_stale": true,
-  "stale_warning": "Alert: File me abhi tak '['23 Dec']' ka hi data hai ('None' missing hai).",
+  "stale_warning": "Alert: File me abhi tak '['24 Dec']' ka hi data hai ('None' missing hai).",
   "indices": {
     "NIFTY": {
       "symbol": "NIFTY",
-      "date": "23 Dec",
-      "close_price": 25526.0,
-      "change_pct": -0.14
+      "date": "24 Dec",
+      "close_price": 25280.4,
+      "change_pct": -0.96
     },
     "BANKNIFTY": {
       "symbol": "BANKNIFTY",
-      "date": "23 Dec",
-      "close_price": 62990.5,
-      "change_pct": 0.13
+      "date": "24 Dec",
+      "close_price": 62977.1,
+      "change_pct": -0.02
     }
   },
   "market_mood": {
-    "total_stocks": 84,
+    "total_stocks": 85,
     "daily_change_mood": {
-      "bull": 48,
-      "bear": 34,
-      "flat": 2,
-      "bull_pct": 59,
-      "bear_pct": 41
+      "bull": 13,
+      "bear": 72,
+      "flat": 0,
+      "bull_pct": 15,
+      "bear_pct": 85
     },
     "technical_trend_mood": {
-      "bull": 22,
-      "bear": 62,
-      "bull_pct": 26,
-      "bear_pct": 74
+      "bull": 18,
+      "bear": 67,
+      "bull_pct": 21,
+      "bear_pct": 79
     }
   },
   "top_gainers": [
     {
-      "stock": "CIPLA",
-      "sector": "Pharma",
-      "close_price": 1564.5,
-      "change_pct": 3.38
+      "stock": "ADANIENT",
+      "sector": "Metal",
+      "close_price": 2286.8,
+      "change_pct": 1.19
     },
     {
-      "stock": "DABUR",
-      "sector": "FMCG",
-      "close_price": 386.0,
-      "change_pct": 2.18
+      "stock": "ADANIPOWER",
+      "sector": "Energy",
+      "close_price": 191.0,
+      "change_pct": 0.92
     },
     {
-      "stock": "AMBUJACEM",
+      "stock": "GRASIM",
       "sector": "Infra",
-      "close_price": 330.0,
-      "change_pct": 1.95
+      "close_price": 3123.4,
+      "change_pct": 0.66
     },
     {
-      "stock": "SIEMENS",
-      "sector": "Capital Goods",
-      "close_price": 3777.4,
-      "change_pct": 1.89
-    },
-    {
-      "stock": "BAJFINANCE",
+      "stock": "CHOLAFIN",
       "sector": "Finance",
-      "close_price": 1087.0,
-      "change_pct": 1.81
+      "close_price": 1743.1,
+      "change_pct": 0.52
     },
     {
-      "stock": "DRREDDY",
+      "stock": "IOC",
+      "sector": "Energy",
+      "close_price": 146.69,
+      "change_pct": 0.38
+    },
+    {
+      "stock": "IRFC",
+      "sector": "Infra",
+      "close_price": 77.04,
+      "change_pct": 0.38
+    },
+    {
+      "stock": "BAJAJ-AUTO",
+      "sector": "Auto",
+      "close_price": 10385.0,
+      "change_pct": 0.34
+    },
+    {
+      "stock": "DIVISLAB",
       "sector": "Pharma",
-      "close_price": 1345.0,
-      "change_pct": 1.8
+      "close_price": 12929.0,
+      "change_pct": 0.33
     },
     {
-      "stock": "MANKIND",
-      "sector": "Pharma",
-      "close_price": 2840.0,
-      "change_pct": 1.73
+      "stock": "HINDZINC",
+      "sector": "Metal",
+      "close_price": 534.4,
+      "change_pct": 0.27
     },
     {
-      "stock": "HINDUNILVR",
-      "sector": "FMCG",
-      "close_price": 2189.0,
-      "change_pct": 1.7
-    },
-    {
-      "stock": "UNIONBANK",
-      "sector": "Banking",
-      "close_price": 196.76,
-      "change_pct": 1.58
-    },
-    {
-      "stock": "BANKBARODA",
-      "sector": "Banking",
-      "close_price": 294.7,
-      "change_pct": 1.52
+      "stock": "TRENT",
+      "sector": "Consumer",
+      "close_price": 3211.0,
+      "change_pct": 0.23
     }
   ],
   "top_losers": [
     {
       "stock": "TECHM",
       "sector": "IT",
-      "close_price": 924.1,
-      "change_pct": -2.8
+      "close_price": 890.7,
+      "change_pct": -3.61
     },
     {
-      "stock": "POLYCAB",
+      "stock": "HINDUNILVR",
+      "sector": "FMCG",
+      "close_price": 2125.0,
+      "change_pct": -2.92
+    },
+    {
+      "stock": "BEL",
       "sector": "Capital Goods",
-      "close_price": 7145.0,
-      "change_pct": -1.59
-    },
-    {
-      "stock": "COALINDIA",
-      "sector": "Energy",
-      "close_price": 382.4,
-      "change_pct": -1.53
-    },
-    {
-      "stock": "LICI",
-      "sector": "Finance",
-      "close_price": 404.5,
-      "change_pct": -1.46
-    },
-    {
-      "stock": "APOLLOHOSP",
-      "sector": "Pharma",
-      "close_price": 9484.5,
-      "change_pct": -1.32
-    },
-    {
-      "stock": "TCS",
-      "sector": "IT",
-      "close_price": 2500.0,
-      "change_pct": -1.3
-    },
-    {
-      "stock": "MARUTI",
-      "sector": "Auto",
-      "close_price": 13450.0,
-      "change_pct": -1.28
-    },
-    {
-      "stock": "HCLTECH",
-      "sector": "IT",
-      "close_price": 1425.0,
-      "change_pct": -1.25
+      "close_price": 412.4,
+      "change_pct": -2.72
     },
     {
       "stock": "WIPRO",
       "sector": "IT",
-      "close_price": 187.06,
-      "change_pct": -1.21
+      "close_price": 182.13,
+      "change_pct": -2.64
     },
     {
-      "stock": "NESTLEIND",
+      "stock": "GODREJCP",
       "sector": "FMCG",
-      "close_price": 1294.1,
-      "change_pct": -1.21
+      "close_price": 847.0,
+      "change_pct": -2.64
+    },
+    {
+      "stock": "BHARTIARTL",
+      "sector": "Telecom",
+      "close_price": 1940.0,
+      "change_pct": -2.51
+    },
+    {
+      "stock": "ITC",
+      "sector": "FMCG",
+      "close_price": 296.5,
+      "change_pct": -2.44
+    },
+    {
+      "stock": "HCLTECH",
+      "sector": "IT",
+      "close_price": 1394.0,
+      "change_pct": -2.18
+    },
+    {
+      "stock": "INDIGO",
+      "sector": "Services",
+      "close_price": 5300.0,
+      "change_pct": -2.08
+    },
+    {
+      "stock": "INFY",
+      "sector": "IT",
+      "close_price": 1083.5,
+      "change_pct": -2.03
     }
   ]
 }
