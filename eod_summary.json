@@ -1,162 +1,162 @@
 {
-  "generated_at_ist": "2026-12-29T16:46:00.499714+05:30",
+  "generated_at_ist": "2026-12-30T16:39:42.599069+05:30",
   "data_as_of_dates": [
-    "29 Dec"
+    "30 Dec"
   ],
   "is_stale": true,
-  "stale_warning": "Alert: File me abhi tak '['29 Dec']' ka hi data hai ('None' missing hai).",
+  "stale_warning": "Alert: File me abhi tak '['30 Dec']' ka hi data hai ('None' missing hai).",
   "indices": {
     "NIFTY": {
       "symbol": "NIFTY",
-      "date": "29 Dec",
-      "close_price": 25274.85,
-      "change_pct": -0.46
+      "date": "30 Dec",
+      "close_price": 25078.65,
+      "change_pct": -0.78
     },
     "BANKNIFTY": {
       "symbol": "BANKNIFTY",
-      "date": "29 Dec",
-      "close_price": 62849.75,
-      "change_pct": -0.86
+      "date": "30 Dec",
+      "close_price": 62653.45,
+      "change_pct": -0.31
     }
   },
   "market_mood": {
-    "total_stocks": 85,
+    "total_stocks": 84,
     "daily_change_mood": {
-      "bull": 27,
-      "bear": 57,
-      "flat": 1,
-      "bull_pct": 32,
-      "bear_pct": 68
+      "bull": 33,
+      "bear": 51,
+      "flat": 0,
+      "bull_pct": 39,
+      "bear_pct": 61
     },
     "technical_trend_mood": {
-      "bull": 18,
-      "bear": 67,
-      "bull_pct": 21,
-      "bear_pct": 79
+      "bull": 20,
+      "bear": 64,
+      "bull_pct": 24,
+      "bear_pct": 76
     }
   },
   "top_gainers": [
     {
-      "stock": "DIVISLAB",
-      "sector": "Pharma",
-      "close_price": 13253.0,
-      "change_pct": 2.31
-    },
-    {
-      "stock": "TRENT",
+      "stock": "DMART",
       "sector": "Consumer",
-      "close_price": 3264.0,
-      "change_pct": 1.65
+      "close_price": 3520.0,
+      "change_pct": 3.24
     },
     {
-      "stock": "TVSMOTOR",
-      "sector": "Auto",
-      "close_price": 4307.6,
-      "change_pct": 1.36
+      "stock": "TATAPOWER",
+      "sector": "Energy",
+      "close_price": 326.0,
+      "change_pct": 3.12
     },
     {
-      "stock": "INDHOTEL",
-      "sector": "Services",
-      "close_price": 911.0,
-      "change_pct": 1.19
+      "stock": "POWERGRID",
+      "sector": "Energy",
+      "close_price": 273.7,
+      "change_pct": 2.62
     },
     {
-      "stock": "ABB",
-      "sector": "Capital Goods",
-      "close_price": 7633.0,
-      "change_pct": 1.1
+      "stock": "WIPRO",
+      "sector": "IT",
+      "close_price": 187.94,
+      "change_pct": 2.6
     },
     {
-      "stock": "BAJAJ-AUTO",
-      "sector": "Auto",
-      "close_price": 10437.0,
-      "change_pct": 0.94
+      "stock": "ULTRACEMCO",
+      "sector": "Infra",
+      "close_price": 11995.0,
+      "change_pct": 2.39
+    },
+    {
+      "stock": "BAJFINANCE",
+      "sector": "Finance",
+      "close_price": 1115.4,
+      "change_pct": 2.3
+    },
+    {
+      "stock": "GRASIM",
+      "sector": "Infra",
+      "close_price": 3176.0,
+      "change_pct": 2.14
     },
     {
       "stock": "SUNPHARMA",
       "sector": "Pharma",
-      "close_price": 2167.5,
-      "change_pct": 0.86
+      "close_price": 2206.2,
+      "change_pct": 1.79
     },
     {
-      "stock": "JSWSTEEL",
-      "sector": "Metal",
-      "close_price": 1318.9,
-      "change_pct": 0.69
-    },
-    {
-      "stock": "ZYDUSLIFE",
-      "sector": "Pharma",
-      "close_price": 1307.9,
-      "change_pct": 0.55
-    },
-    {
-      "stock": "LICI",
-      "sector": "Finance",
-      "close_price": 403.6,
-      "change_pct": 0.4
-    }
-  ],
-  "top_losers": [
-    {
-      "stock": "HAL",
-      "sector": "Capital Goods",
-      "close_price": 5452.0,
-      "change_pct": -3.42
-    },
-    {
-      "stock": "BEL",
-      "sector": "Capital Goods",
-      "close_price": 400.0,
-      "change_pct": -3.33
-    },
-    {
-      "stock": "CANBK",
-      "sector": "Banking",
-      "close_price": 121.0,
-      "change_pct": -2.47
-    },
-    {
-      "stock": "IDEA",
-      "sector": "Telecom",
-      "close_price": 10.54,
-      "change_pct": -1.86
-    },
-    {
-      "stock": "IRFC",
-      "sector": "Infra",
-      "close_price": 75.42,
-      "change_pct": -1.78
-    },
-    {
-      "stock": "CIPLA",
-      "sector": "Pharma",
-      "close_price": 1513.0,
-      "change_pct": -1.68
+      "stock": "ONGC",
+      "sector": "Energy",
+      "close_price": 219.55,
+      "change_pct": 1.64
     },
     {
       "stock": "PNB",
       "sector": "Banking",
-      "close_price": 142.15,
-      "change_pct": -1.56
+      "close_price": 144.3,
+      "change_pct": 1.51
+    }
+  ],
+  "top_losers": [
+    {
+      "stock": "CGPOWER",
+      "sector": "Capital Goods",
+      "close_price": 734.8,
+      "change_pct": -5.27
     },
     {
-      "stock": "BANKBARODA",
-      "sector": "Banking",
-      "close_price": 290.5,
-      "change_pct": -1.53
+      "stock": "POLYCAB",
+      "sector": "Capital Goods",
+      "close_price": 6749.5,
+      "change_pct": -5.1
     },
     {
-      "stock": "SBIN",
-      "sector": "Banking",
-      "close_price": 1085.1,
-      "change_pct": -1.52
+      "stock": "IDEA",
+      "sector": "Telecom",
+      "close_price": 9.97,
+      "change_pct": -4.76
     },
     {
-      "stock": "MARUTI",
-      "sector": "Auto",
-      "close_price": 12963.0,
-      "change_pct": -1.42
+      "stock": "SUZLON",
+      "sector": "Capital Goods",
+      "close_price": 30.48,
+      "change_pct": -4.75
+    },
+    {
+      "stock": "HAL",
+      "sector": "Capital Goods",
+      "close_price": 5247.5,
+      "change_pct": -3.75
+    },
+    {
+      "stock": "LICI",
+      "sector": "Finance",
+      "close_price": 388.5,
+      "change_pct": -3.74
+    },
+    {
+      "stock": "ADANIPOWER",
+      "sector": "Energy",
+      "close_price": 181.1,
+      "change_pct": -3.1
+    },
+    {
+      "stock": "DABUR",
+      "sector": "FMCG",
+      "close_price": 365.0,
+      "change_pct": -2.85
+    },
+    {
+      "stock": "ABB",
+      "sector": "Capital Goods",
+      "close_price": 7421.0,
+      "change_pct": -2.78
+    },
+    {
+      "stock": "VEDL",
+      "sector": "Metal",
+      "close_price": 217.39,
+      "change_pct": -2.52
     }
   ]
 }
