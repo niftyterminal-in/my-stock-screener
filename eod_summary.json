@@ -1,162 +1,162 @@
 {
-  "generated_at_ist": "2026-12-30T16:39:42.599069+05:30",
+  "generated_at_ist": "2026-12-31T16:41:07.949495+05:30",
   "data_as_of_dates": [
-    "30 Dec"
+    "31 Dec"
   ],
   "is_stale": true,
-  "stale_warning": "Alert: File me abhi tak '['30 Dec']' ka hi data hai ('None' missing hai).",
+  "stale_warning": "Alert: File me abhi tak '['31 Dec']' ka hi data hai ('None' missing hai).",
   "indices": {
     "NIFTY": {
       "symbol": "NIFTY",
-      "date": "30 Dec",
-      "close_price": 25078.65,
-      "change_pct": -0.78
+      "date": "31 Dec",
+      "close_price": 25309.9,
+      "change_pct": 0.92
     },
     "BANKNIFTY": {
       "symbol": "BANKNIFTY",
-      "date": "30 Dec",
-      "close_price": 62653.45,
-      "change_pct": -0.31
+      "date": "31 Dec",
+      "close_price": 62959.55,
+      "change_pct": 0.49
     }
   },
   "market_mood": {
-    "total_stocks": 84,
+    "total_stocks": 85,
     "daily_change_mood": {
-      "bull": 33,
-      "bear": 51,
-      "flat": 0,
-      "bull_pct": 39,
-      "bear_pct": 61
+      "bull": 56,
+      "bear": 28,
+      "flat": 1,
+      "bull_pct": 67,
+      "bear_pct": 33
     },
     "technical_trend_mood": {
-      "bull": 20,
+      "bull": 21,
       "bear": 64,
-      "bull_pct": 24,
-      "bear_pct": 76
+      "bull_pct": 25,
+      "bear_pct": 75
     }
   },
   "top_gainers": [
     {
-      "stock": "DMART",
-      "sector": "Consumer",
-      "close_price": 3520.0,
-      "change_pct": 3.24
-    },
-    {
-      "stock": "TATAPOWER",
-      "sector": "Energy",
-      "close_price": 326.0,
-      "change_pct": 3.12
-    },
-    {
-      "stock": "POWERGRID",
-      "sector": "Energy",
-      "close_price": 273.7,
-      "change_pct": 2.62
-    },
-    {
-      "stock": "WIPRO",
-      "sector": "IT",
-      "close_price": 187.94,
-      "change_pct": 2.6
-    },
-    {
-      "stock": "ULTRACEMCO",
-      "sector": "Infra",
-      "close_price": 11995.0,
-      "change_pct": 2.39
-    },
-    {
-      "stock": "BAJFINANCE",
-      "sector": "Finance",
-      "close_price": 1115.4,
-      "change_pct": 2.3
-    },
-    {
-      "stock": "GRASIM",
-      "sector": "Infra",
-      "close_price": 3176.0,
-      "change_pct": 2.14
-    },
-    {
-      "stock": "SUNPHARMA",
-      "sector": "Pharma",
-      "close_price": 2206.2,
-      "change_pct": 1.79
-    },
-    {
-      "stock": "ONGC",
-      "sector": "Energy",
-      "close_price": 219.55,
-      "change_pct": 1.64
-    },
-    {
-      "stock": "PNB",
-      "sector": "Banking",
-      "close_price": 144.3,
-      "change_pct": 1.51
-    }
-  ],
-  "top_losers": [
-    {
-      "stock": "CGPOWER",
-      "sector": "Capital Goods",
-      "close_price": 734.8,
-      "change_pct": -5.27
-    },
-    {
       "stock": "POLYCAB",
       "sector": "Capital Goods",
-      "close_price": 6749.5,
-      "change_pct": -5.1
-    },
-    {
-      "stock": "IDEA",
-      "sector": "Telecom",
-      "close_price": 9.97,
-      "change_pct": -4.76
-    },
-    {
-      "stock": "SUZLON",
-      "sector": "Capital Goods",
-      "close_price": 30.48,
-      "change_pct": -4.75
-    },
-    {
-      "stock": "HAL",
-      "sector": "Capital Goods",
-      "close_price": 5247.5,
-      "change_pct": -3.75
-    },
-    {
-      "stock": "LICI",
-      "sector": "Finance",
-      "close_price": 388.5,
-      "change_pct": -3.74
-    },
-    {
-      "stock": "ADANIPOWER",
-      "sector": "Energy",
-      "close_price": 181.1,
-      "change_pct": -3.1
-    },
-    {
-      "stock": "DABUR",
-      "sector": "FMCG",
-      "close_price": 365.0,
-      "change_pct": -2.85
-    },
-    {
-      "stock": "ABB",
-      "sector": "Capital Goods",
-      "close_price": 7421.0,
-      "change_pct": -2.78
+      "close_price": 7300.0,
+      "change_pct": 8.16
     },
     {
       "stock": "VEDL",
       "sector": "Metal",
-      "close_price": 217.39,
-      "change_pct": -2.52
+      "close_price": 229.0,
+      "change_pct": 5.34
+    },
+    {
+      "stock": "BAJAJ-AUTO",
+      "sector": "Auto",
+      "close_price": 10840.0,
+      "change_pct": 4.23
+    },
+    {
+      "stock": "CGPOWER",
+      "sector": "Capital Goods",
+      "close_price": 762.0,
+      "change_pct": 3.7
+    },
+    {
+      "stock": "TCS",
+      "sector": "IT",
+      "close_price": 2518.9,
+      "change_pct": 3.56
+    },
+    {
+      "stock": "HAL",
+      "sector": "Capital Goods",
+      "close_price": 5433.0,
+      "change_pct": 3.54
+    },
+    {
+      "stock": "DABUR",
+      "sector": "FMCG",
+      "close_price": 376.95,
+      "change_pct": 3.27
+    },
+    {
+      "stock": "ADANIPOWER",
+      "sector": "Energy",
+      "close_price": 186.65,
+      "change_pct": 3.06
+    },
+    {
+      "stock": "KOTAKBANK",
+      "sector": "Banking",
+      "close_price": 521.7,
+      "change_pct": 3.04
+    },
+    {
+      "stock": "HCLTECH",
+      "sector": "IT",
+      "close_price": 1434.5,
+      "change_pct": 2.68
+    }
+  ],
+  "top_losers": [
+    {
+      "stock": "ULTRACEMCO",
+      "sector": "Infra",
+      "close_price": 11590.0,
+      "change_pct": -3.38
+    },
+    {
+      "stock": "SUNPHARMA",
+      "sector": "Pharma",
+      "close_price": 2136.0,
+      "change_pct": -3.18
+    },
+    {
+      "stock": "GRASIM",
+      "sector": "Infra",
+      "close_price": 3120.2,
+      "change_pct": -1.76
+    },
+    {
+      "stock": "DIVISLAB",
+      "sector": "Pharma",
+      "close_price": 13080.0,
+      "change_pct": -1.58
+    },
+    {
+      "stock": "TITAN",
+      "sector": "Consumer",
+      "close_price": 4721.0,
+      "change_pct": -1.55
+    },
+    {
+      "stock": "TATAPOWER",
+      "sector": "Energy",
+      "close_price": 321.0,
+      "change_pct": -1.53
+    },
+    {
+      "stock": "BANKBARODA",
+      "sector": "Banking",
+      "close_price": 289.55,
+      "change_pct": -1.46
+    },
+    {
+      "stock": "WIPRO",
+      "sector": "IT",
+      "close_price": 185.26,
+      "change_pct": -1.43
+    },
+    {
+      "stock": "DMART",
+      "sector": "Consumer",
+      "close_price": 3480.0,
+      "change_pct": -1.14
+    },
+    {
+      "stock": "ONGC",
+      "sector": "Energy",
+      "close_price": 217.33,
+      "change_pct": -1.01
     }
   ]
 }
